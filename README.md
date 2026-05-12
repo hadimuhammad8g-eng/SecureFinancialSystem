@@ -1,4 +1,4 @@
-# Secure Financial System (Vibe Verse)
+# Secure Financial System  (Nexus-Core)
 
 A robust and secure banking console application developed in Java. This project focuses on high-level security practices and clean object-oriented design.
 
